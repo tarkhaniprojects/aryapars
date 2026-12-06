@@ -16,8 +16,10 @@
 <div class="tabs"><button class="tab active" id="searchTab" onclick="switchTab('search')">جست‌وجو</button><button class="tab" id="manageTab" onclick="switchTab('manage')">مدیریت واژگان</button></div>
 <section class="manager" id="manager"><div class="toolbar"><input id="manageSearch" placeholder="جست‌وجو در فهرست واژگان..." oninput="renderTable()"><button class="btn btn-primary" onclick="openModal()">＋ افزودن واژه</button></div><div class="table-wrap"><table><thead><tr><th>واژه تازی</th><th>برابر پارسی</th><th>توضیحات</th><th>عملیات</th></tr></thead><tbody id="wordRows"></tbody></table></div><div class="pagination"><span id="pageInfo"></span><div><button class="btn btn-light" onclick="changePage(-1)">قبلی</button> <button class="btn btn-light" onclick="changePage(1)">بعدی</button></div></div></section>
 <footer><h4>
-    طراحی و توسعه: علیرضا حاجی طرخانی <br>
-     alireza.tarkhani@gmail.com
+    طراحی و توسعه انواع وب سایت    <br>
+    همراه با گواهینامه تضمین کیفیت     <br>
+    علیرضا حاجی طرخانی            <br>
+    
          </h4>
     </footer></main>
 <div class="modal-back" id="modalBack" onclick="if(event.target===this)closeModal()"><div class="modal"><h3 id="modalTitle">افزودن وازه</h3><p class="desc">اطلاعات واژه را در فیلدهای زیر بنویسید.</p><div class="field"><label for="fTazi">واژه تازی</label><input id="fTazi" placeholder="واژه تازی را بنویسید"></div><div class="field"><label for="fParsi">برابر پارسی</label><input id="fParsi" placeholder="برابر پارسی را بنویسید"></div><div class="field"><label for="fNote">توضیحات (اختیاری)</label><textarea id="fNote" rows="3" placeholder="اگر توضیحی وجود دارد، اینجا بنویسید"></textarea></div><div class="modal-actions"><button class="btn btn-primary" onclick="saveWord()">ذخیره</button><button class="btn btn-light" onclick="closeModal()">انصراف</button></div></div></div><div class="toast" id="toast"></div>
